@@ -8,7 +8,7 @@ from autogen_agentchat.agents import AssistantAgent
 from autogen_agentchat.messages import TextMessage
 from autogen_ext.models.openai import OpenAIChatCompletionClient
 
-import save_result_as_image
+from save_result_as_image import save_result_as_image
 
 # Load the API key from .env before creating the model client.
 load_dotenv()
@@ -51,4 +51,4 @@ async def main() -> None:
 
 
 if __name__ == "__main__":
-    asyncio.run(main())  #when running in a script, use asyncio.run() to execute the main coroutine
+    asyncio.run(main()) 
