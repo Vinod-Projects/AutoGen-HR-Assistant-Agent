@@ -6,7 +6,7 @@ A Python demonstration that uses Microsoft AutoGen and an OpenAI chat model to g
 
 - Creates an AutoGen `AssistantAgent` configured as an HR assistant.
 - Uses the `gpt-4o-mini` model through an OpenAI chat completion client.
-- Sends a predefined HR prompt requesting a five-line, bullet-point job description.
+- Sends a predefined HR prompt requesting a five-line, bullet-point job description.   
 - Reads the API key securely from a local `.env` file.
 - Extracts the final text response sent by the assistant.
 - Saves the response to `hr_result.png` with a styled title, text wrapping, and padding.
